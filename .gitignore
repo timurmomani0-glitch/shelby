@@ -1,0 +1,3 @@
+# Local agent runtime state (contains session command logs)
+.claude-flow/
+.swarm/
